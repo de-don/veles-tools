@@ -1,6 +1,7 @@
 {
   "name": "veles-tools",
   "version": "2.9.0",
+  "license": "MIT",
   "private": true,
   "scripts": {
     "dev": "vite build --watch --config extension/ui/vite.config.mts",

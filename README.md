@@ -27,6 +27,12 @@
 2. Отметьте интересующие бэктесты и нажмите «Собрать статистику».
 3. Используйте чекбокс «В статистике», чтобы временно исключить строки и пересчитать сводные карточки и графики.
 
+## Лицензия
+Проект распространяется под лицензией [MIT](LICENSE): открытый исходный код, можно использовать, изменять и распространять.
+
+## English summary
+Veles Tools is an open-source browser extension (Chrome, MIT) that adds a workspace on top of the official [veles.finance](https://veles.finance/) API: multi-backtest queues over bots and currencies, aggregated backtest statistics, bulk bot cloning and editing. Everything runs locally in the browser; no data leaves it. See `docs/INSTALLATION.md` to install from the Chrome Web Store, a release ZIP or source.
+
 ## Дополнительные материалы
 - Руководство для разработчиков: `DEVELOPMENT.md`
 - Правила контрибьюции и commit-формат: `CONTRIBUTING.md`
